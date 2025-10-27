@@ -17,7 +17,7 @@
         "@playform/compress": "^0.1.7",
         "@tailwindcss/vite": "^4.0.17",
         "@thumbmarkjs/thumbmarkjs": "^0.20.0",
-        "astro": "^5.5.5",
+        "astro": "^5.14.3",
         "astro-embed": "^0.9.0",
         "astro-seo": "^0.8.4",
         "clsx": "^2.1.1",
